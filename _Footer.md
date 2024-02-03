@@ -5,11 +5,11 @@ El manifiesto reactivo es un conjunto de principios que definen la programación
 Eventual consistencia: Los datos se consideran consistentes cuando todos los observadores ven el mismo valor.
 Emisión de datos: Los datos se emiten de forma asíncrona, a medida que están disponibles.
 Reacción a los cambios: Los observadores reaccionan a los cambios en los datos emitiendo nuevos datos.
-* Flujo de datos: Los programas reactivos se basan en la idea de que los datos fluyen a través del sistema.
-* Asincronía: Las operaciones se ejecutan de forma asíncrona siempre que sea posible.
-* No bloqueo: Las operaciones no bloquean el hilo principal del programa.
-* Retroalimentación: Los programas reactivos son sensibles a los cambios en los datos.
-* Composición: Los programas reactivos se pueden componer de forma modular.
+* **Flujo de datos:** Los programas reactivos se basan en la idea de que los datos fluyen a través del sistema.
+* **Asincronía:** Las operaciones se ejecutan de forma asíncrona siempre que sea posible.
+* **No bloqueo:** Las operaciones no bloquean el hilo principal del programa.
+* **Retroalimentación:** Los programas reactivos son sensibles a los cambios en los datos.
+* **Composición:** Los programas reactivos se pueden componer de forma modular.
 
 
 # Ventajas / desventajas
