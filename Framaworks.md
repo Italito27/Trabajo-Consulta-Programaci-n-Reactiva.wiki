@@ -19,6 +19,9 @@
 * Características: Microservicios, Akka, Cassandra, HTTP.
 * Sitio web: https://www.lagomframework.com/
 
+## Beneficios de usar Frameworks Reactivos
+
+
 ### 1. Mayor capacidad de respuesta:
 
 * Permiten crear interfaces de usuario más sensibles y receptivas a las interacciones del usuario.
